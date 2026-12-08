@@ -1,0 +1,17 @@
+{
+  "bits": 4,
+  "seed": 42,
+  "steps": 4000,
+  "calibration_samples": 512,
+  "test_samples": 4096,
+  "nearest_calibration_mse": 0.009857722030553474,
+  "adaround_calibration_mse": 0.0019612389822734086,
+  "nearest_test_mse": 0.01003257259834235,
+  "adaround_test_mse": 0.0019248074505239902,
+  "nearest_weight_mse": 0.0004979295605942366,
+  "adaround_weight_mse": 0.0006503457172361136,
+  "changed_rounding_decisions": 19,
+  "total_weights": 192,
+  "fraction_near_binary": 1.0,
+  "test_mse_reduction_percent": 80.81441792066354
+}

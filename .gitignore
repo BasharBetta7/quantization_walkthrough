@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Downloaded datasets and generated training artifacts
+data/
+qat_resnet18_results/
+.ipynb_checkpoints/

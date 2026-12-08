@@ -9,6 +9,9 @@ authors = [
 requires-python = ">=3.12"
 dependencies = []
 
+[project.optional-dependencies]
+simulation = ["numpy>=2", "matplotlib>=3.9"]
+
 [project.scripts]
 quantizationguide = "quantizationguide:main"
 
