@@ -13,3 +13,5 @@ wheels/
 data/
 qat_resnet18_results/
 .ipynb_checkpoints/
+outputs/
+
